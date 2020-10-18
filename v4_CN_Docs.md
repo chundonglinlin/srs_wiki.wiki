@@ -116,5 +116,16 @@
 * files:  
     > trunk/src/utest/srs_utest_rtc.cpp
 
+---
+### 2020-10-02
+
+**Refine resource manager, ignore unsubscribed handler**
+* commit: [776f24cf3](https://github.com/ossrs/srs/commit/776f24cf3de45297f2d946f29da5efeb0480e420)
+* files:  
+    > trunk/src/app/srs_app_conn.cpp  
+    trunk/src/app/srs_app_conn.hpp  
+    trunk/src/app/srs_app_log.hpp  
+    trunk/src/utest/srs_utest_rtc.cpp  
+    
 
 ---
