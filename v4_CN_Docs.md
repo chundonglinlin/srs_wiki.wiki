@@ -93,11 +93,28 @@
     trunk/src/main/srs_main_server.cpp  
 
 **For [#1780](https://github.com/ossrs/srs/issues/1780), build fail on ubuntu:focal. 3.0.144**
-* commit: []()
+* commit: [13af54171](https://github.com/ossrs/srs/commit/13af54171f2f809015560db88a55252c28c9ab85)
 * files:  
     > trunk/src/core/srs_core.hpp  
     trunk/src/kernel/srs_kernel_utility.cpp  
     trunk/src/protocol/srs_protocol_utility.cpp
+
+---
+### 2020-10-03
+
+**RTC: Refine DTLS ARQ, use step interval**
+* commit: [ba6462aa](https://github.com/ossrs/srs/commit/ba6462aab477eaf26813b9b25d5feef4c2dab66d)
+* files:  
+    > trunk/src/app/srs_app_log.hpp  
+    trunk/src/app/srs_app_rtc_dtls.cpp  
+    trunk/src/app/srs_app_rtc_dtls.hpp  
+    trunk/src/utest/srs_utest.hpp
+    trunk/src/utest/srs_utest_rtc.cpp
+
+**RTC: Refine utest for DTLS**
+* commit: [e6139102](https://github.com/ossrs/srs/commit/e61391028ea4d0617ab3c718b667afa5842f12ac)
+* files:  
+    > trunk/src/utest/srs_utest_rtc.cpp
 
 
 ---
