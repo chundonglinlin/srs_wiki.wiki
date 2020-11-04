@@ -2,6 +2,39 @@
 
 **代码提交列表** [Commits](https://github.com/ossrs/srs/commits/feature/rtc)  
 ---
+
+### 2020-10-23
+
+---
+
+### 2020-10-22
+
+**RTC: Use FFmpeg to transcode aac to opus**
+* commit: [d5a0ad3](https://github.com/ossrs/srs/commit/d5a0ad3dd8b6234011737c86027091f296783f7d)
+* files:  
+    > trunk/src/app/srs_app_rtc_codec.cpp  
+    trunk/src/app/srs_app_rtc_codec.hpp  
+    trunk/src/app/srs_app_rtc_source.cpp
+
+**ST: Allow set the default stack size**
+* commit: [97880f6bb7](https://github.com/ossrs/srs/commit/97880f6bb7fbe247c628459a62933970e9497a27)
+* files:  
+    > trunk/src/app/srs_app_recv_thread.cpp  
+    trunk/src/app/srs_app_st.cpp  
+    trunk/src/app/srs_app_st.hpp  
+
+***
+
+### 2020-10-19
+
+**RTC: add comment for DTLS packet**
+* commit: [a14f26971b](https://github.com/ossrs/srs/commit/a14f26971bf448f27d7f37318b1d30bf89da857f)
+* files:  
+    > trunk/src/app/srs_app_rtc_dtls.cpp
+
+
+***
+
 ### 2020-10-14
 
 **RTC: Refine js for player** 
